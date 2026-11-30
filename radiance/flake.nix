@@ -95,7 +95,7 @@
             # is treated as AUTO and the "ON but not found" hard error never
             # fires.
             "-DRAD_WITH_FFMPEG=ON"
-            (pkgs.lib.strings.cmakeFeature "RAD_GPU_TARGETS" "gfx1200;gfx1030")
+            (pkgs.lib.strings.cmakeFeature "RAD_GPU_TARGETS" "gfx1201;gfx1030")
 
             (pkgs.lib.strings.cmakeFeature "RAD_HIPCC" "${rocmEnv}/bin/hipcc")
             (pkgs.lib.strings.cmakeFeature "RAD_HIP_RUNTIME" "${rocmEnv}/lib/libamdhip64.so")
