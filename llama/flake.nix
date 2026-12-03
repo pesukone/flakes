@@ -14,11 +14,6 @@
       url = "github:poolsideai/llama.cpp";
       flake = false;
     };
-
-    llama-ui-assets = {
-      url = "https://github.com/ggml-org/llama.cpp/releases/download/b9860/llama-b9860-ui.tar.gz";
-      flake = false;
-    };
   };
 
   outputs =
@@ -28,7 +23,6 @@
       flake-utils,
       llama-src,
       poolside-llama-src,
-      llama-ui-assets,
     }:
     flake-utils.lib.eachDefaultSystem (
       system:
@@ -89,11 +83,6 @@
             INTEL_OPENVINO_DIR = "${pkgs.openvino}";
             OpenVINO_DIR = "${pkgs.openvino}/runtime/cmake";
           };
-
-          postConfigure = ''
-            mkdir tools/ui/dist
-            cp -r ${llama-ui-assets}/* tools/ui/dist/
-          '';
         };
 
         packages.poolside-llama = pkgs.stdenv.mkDerivation {
@@ -146,11 +135,6 @@
             INTEL_OPENVINO_DIR = "${pkgs.openvino}";
             OpenVINO_DIR = "${pkgs.openvino}/runtime/cmake";
           };
-
-          postConfigure = ''
-            mkdir tools/ui/dist
-            cp -r ${llama-ui-assets}/* tools/ui/dist/
-          '';
         };
 
         packages.default = packages.llama;
