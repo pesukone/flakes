@@ -21,11 +21,11 @@
     "llama-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796323071,
-        "narHash": "sha256-7vjWrhQI0GWoPpzmALNzrq0JzZI0YLxtGjPg7v6Smd0=",
+        "lastModified": 1796822241,
+        "narHash": "sha256-MPQ6/hSV3MbCEdZTOyu/JeqJVyHZCkVfLlICK91PjJE=",
         "owner": "ggml-org",
         "repo": "llama.cpp",
-        "rev": "2d4f84836c8c1d1722496b9eb3d5d99dd1ed1ba5",
+        "rev": "279ba5e94eafd82b0ef120dcfae8ba09af4ddc12",
         "type": "github"
       },
       "original": {
@@ -36,11 +36,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796323305,
-        "narHash": "sha256-/tAhymB8QAp20Asp7X/ATypWOGcVaz4SYEdGxJJhKoM=",
+        "lastModified": 1796826108,
+        "narHash": "sha256-yCR8Tw+yVKk9iT3n5duK8np5OQIlW2JRlg84Ds6yYMA=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "9e89402b4e4a66639ab260be95d0ad8535c8a79a",
+        "rev": "65a2d3e45d1ea4dd392055fd8054c61ce15a0d19",
         "type": "github"
       },
       "original": {
