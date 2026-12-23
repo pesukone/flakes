@@ -65,22 +65,6 @@
             ffmpeg
           ];
 
-          /*
-            ROCm's clang (7.x / LLVM 22, what nixpkgs ships) compresses
-            offload bundles by default (fat binary magic CCOB), but the AQL
-            backend extracts the code object from the embedded fat binary
-            itself and refuses a compressed bundle at first launch: "the fat
-            binary is a compressed offload bundle; build the kernel library
-            without --offload-compress". rad_hipify() already forces the
-            uncompressed form for kernel plugins, but not for the engine's
-            own kernels in rad_core (aql_blit.hip, advance.hip, wtab.hip,
-            xprefetch.hip), so without this patch every device dispatch
-            fails. (Cannot be passed via cmakeFlags: a multi-word -D value
-            is word-split by the build hook.) Drop the patch once upstream
-            applies it.
-          */
-          patches = [ ./radiance-core-no-offload-compress.patch ];
-
           NIX_CFLAGS_COMPILE = [
             "-Wno-error=format-security"
           ];

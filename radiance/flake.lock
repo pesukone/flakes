@@ -20,11 +20,25 @@
     },
     "nixpkgs": {
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1796826108,
         "narHash": "sha256-yCR8Tw+yVKk9iT3n5duK8np5OQIlW2JRlg84Ds6yYMA=",
+||||||| parent of 9585c7b (update radiance)
+        "lastModified": 1796732051,
+        "narHash": "sha256-E77DGxLPa4+FJyQYW6NF/n5N/u8Wouc+3JNQ5arWF70=",
+=======
+        "lastModified": 1798025690,
+        "narHash": "sha256-zf5ZKL/8+Rn4B5FmIzEKoDVfUPJAqSmuakOdbRZwr8M=",
+>>>>>>> 9585c7b (update radiance)
         "owner": "nixos",
         "repo": "nixpkgs",
+<<<<<<< HEAD
         "rev": "65a2d3e45d1ea4dd392055fd8054c61ce15a0d19",
+||||||| parent of 9585c7b (update radiance)
+        "rev": "2c4aca94289fda784ae23345596e5c4e170f2723",
+=======
+        "rev": "ff8608465e19eba016584230012cfac7b9614c86",
+>>>>>>> 9585c7b (update radiance)
         "type": "github"
       },
       "original": {
@@ -36,11 +50,27 @@
     "radiance-src": {
       "flake": false,
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1796749567,
         "narHash": "sha256-4rwM+s1UHMpzpy93zuM+GvOr1ooG+Fo9hQdXJYyPrW4=",
+||||||| parent of 9585c7b (update radiance)
+        "lastModified": 1796496743,
+        "narHash": "sha256-jsAO4JVKbJXaJmWdQi/EFIG1ZFJ7ylwzF9NhtQlCfeo=",
+=======
+        "lastModified": 1798013710,
+        "narHash": "sha256-+DkdqbSM3W1IE6OpLheOSNMEgH/OHmC/tN8PuxfT7ZQ=",
+>>>>>>> 9585c7b (update radiance)
         "ref": "refs/heads/main",
+<<<<<<< HEAD
         "rev": "d6be929d0909c6ef37e20951bf8b53e0c6a8d6b4",
         "revCount": 1326,
+||||||| parent of 9585c7b (update radiance)
+        "rev": "9daa52a91e309dd98982d2e9cb3209eae2bbc734",
+        "revCount": 1325,
+=======
+        "rev": "fdf733d9307ee462d1ac270973b7b7c18fde8609",
+        "revCount": 1334,
+>>>>>>> 9585c7b (update radiance)
         "type": "git",
         "url": "https://codeberg.org/StillDeadCode/radiance.git"
       },
