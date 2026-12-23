@@ -1,0 +1,11 @@
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -16,7 +16,7 @@
+   "tiktoken>=0.12.0",
+   "einops>=0.8.0",
+   "scipy>=1.12.0",
+-  "tqdm>=4.70.1",
++  "tqdm>=4.70",
+   "packaging",
+   "requests",
+   "transformers>=5,<6",
